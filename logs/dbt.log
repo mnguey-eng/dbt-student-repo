@@ -1,0 +1,9 @@
+==================== 2026-12-05T21:36:13.529749Z | 01a24822-dacf-7b42-ba74-68dd96f15520 ====================
+21:36:13.530871 [info ]: Installing dbt project and profile setup
+21:36:13.584271 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+21:36:13.587827 [info ]: Success Project created successfully!
+21:36:13.588275 [info ]: Info Project name: airbnb
+21:36:13.588403 [info ]: Info Project directory: airbnb
+21:36:13.814439 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' successfully [284ms]

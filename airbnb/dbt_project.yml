@@ -1,0 +1,33 @@
+# Name of the project
+name: airbnb
+version: '1.0.0'
+
+# This setting configures which "profile" dbt uses for this project.
+profile: airbnb
+
+# Configuring the source-paths setting to specify where dbt should look for source files
+seed-paths: ["seeds"]
+model-paths: ["models"]
+analysis-paths: ["analysis"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:        # Configuring the clean-targets setting to specify which directories dbt should clean when running the 'dbt clean' command
+  - "target"
+  - "dbt_packages"
+
+seeds:
+  # Builds seeds into '<your_schema_name>_raw'
+  airbnb:
+    +schema: raw
+
+# Configuring the models setting to specify how dbt should materialize models in the project
+models:
+  airbnb:
+    +static_analysis: strict
+    # Materialize staging models as views, and marts as tables
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
